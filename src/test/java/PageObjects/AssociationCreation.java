@@ -18,10 +18,7 @@ public class AssociationCreation extends BasePage {
     public AssociationCreation(WebDriver driver) {
         super(driver);
         this.actions = new Actions(driver);
-        ;
-
     }
-
 
     @FindBy(xpath = "//span[normalize-space()='My Pages']")
     private WebElement myPages;
@@ -70,24 +67,6 @@ public class AssociationCreation extends BasePage {
     @FindBy(xpath = "//button[@aria-label='Zoom out']")
     private WebElement zoomOut;
 
-    @FindBy(xpath = "//button[@aria-label='Move up']")
-    private WebElement moveUpButton;
-
-    @FindBy(xpath = "//button[@aria-label='Move left']")
-    private WebElement moveLeftButton;
-
-    @FindBy(xpath = "//td[text()='Country']/following-sibling::td")
-    private WebElement countryField;
-
-    @FindBy(xpath = "//td[text()='Region']/following-sibling::td")
-    private WebElement regionField;
-
-    @FindBy(xpath = "//td[text()='City']/following-sibling::td")
-    private WebElement cityField;
-
-    @FindBy(xpath = "//td[text()='Latitude, Longitude']/following-sibling::td")
-    private WebElement latLonField;
-
     @FindBy(xpath = "//button[@aria-label='Toggle fullscreen view' and @aria-pressed='false']")
     private WebElement btnFullScreen;  // same button toggles back
 
@@ -129,11 +108,10 @@ public class AssociationCreation extends BasePage {
     private WebElement pageContentEditor1;
 
 
-    @FindBy(xpath = "//input[@name='proofOfAssociation.0.title']/preceding-sibling::div ")
+    @FindBy(xpath = "//input[@name='proofOfAssociation.0.title']/preceding-sibling::div")
     WebElement titleDropdown;
-    @FindBy(xpath="//div[contains(@class,'Mui') and normalize-space()='Affiliation certificate']")
+    @FindBy(xpath = "//*[contains(@class,'Mui') and normalize-space()='License Document']")
     WebElement titleSelection;
-
     @FindBy(xpath = "//input[@type='file' and @name='proofOfAssociation.0.file']")
     WebElement uploadFileInput;
 
@@ -153,10 +131,12 @@ public class AssociationCreation extends BasePage {
     private WebElement saturdayEndTime;
     @FindBy(xpath = "//button[normalize-space()='Sunday']")
     private WebElement sunday;
-    @FindBy(xpath="//label[normalize-space()='Open Time']/following::input[@type='time'][1]")
+    @FindBy(xpath = "//label[normalize-space()='Open Time']/following::input[@type='time'][1]")
     private WebElement sundayStartTime;
-    @FindBy(xpath="//label[normalize-space()='Close Time']/following::input[@type='time'][1]")
+    @FindBy(xpath = "//label[normalize-space()='Close Time']/following::input[@type='time'][1]")
     private WebElement sundayEndTime;
+    @FindBy(xpath = "//button[@type='submit']")
+    private WebElement btnRegister;
 
     public void openMyPages() {
         click(myPages);
@@ -215,7 +195,7 @@ public class AssociationCreation extends BasePage {
         sendKeys(txtTotalMembers, "50");
     }
 
-    public void selectCountryFromMap(){
+    /*public void selectCountryFromMap(){
         click(btnFullScreen);
         click(cameraControls);
         System.out.println("clicked on camera controls");
@@ -230,54 +210,86 @@ public class AssociationCreation extends BasePage {
 
         actions.moveToElement(markerElement)
                 .clickAndHold()
-                .pause(Duration.ofMillis(300))
-                .moveByOffset(80, 20)
-                .pause(Duration.ofMillis(300))
-                .moveByOffset(80, 20)
-                .pause(Duration.ofMillis(300))
-                .moveByOffset(80, 20)
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(0, -199)
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(0 ,-199)
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(0, 199)
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(0, -199)
+
                 .release()
                 .perform();
 
         click(toggleFullScreenOut);
         System.out.println("selected srilanka");
-    }
-    public void moveMarkerToKuwait() throws InterruptedException {
-        // Step 1: Open fullscreen
-        wait.until(ExpectedConditions.elementToBeClickable(btnFullScreen)).click();
-        // Step 2: Zoom in for precision
-        for (int i = 0; i < 2; i++) {
-            wait.until(ExpectedConditions.elementToBeClickable(cameraControls)).click();
-            Thread.sleep(500);
+    }*/
+
+    /*public void selectCountryFromMap() throws InterruptedException {
+        click(btnFullScreen);
+        System.out.println("clicked on Full screen ");
+        click(cameraControls);
+        System.out.println("clicked on camera controls");
+        for (int i = 0; i <6; i++) {
+            click(zoomOut);
+            Thread.sleep(1000); // 1 second wait
         }
+        System.out.println("clicked on zoom out button five times");
 
-        // Step 3: Activate map by clicking a camera control once
-        wait.until(ExpectedConditions.elementToBeClickable(moveUpButton)).click();
-        Thread.sleep(500);
+        Actions actions = new Actions(driver);
 
-        // Step 4: Move the marker itself to Kuwait using JavaScript
-        ((JavascriptExecutor) driver).executeScript(
-                "if (typeof marker !== 'undefined') {" +
-                        "  marker.setPosition(new google.maps.LatLng(29.3759, 47.9774));" +
-                        "  google.maps.event.trigger(marker, 'dragend');" +
-                        "}"
-        );
+        actions.moveToElement(markerElement)
+                .clickAndHold()
+                .pause(Duration.ofMillis(300))
+                .moveByOffset(-300, -190)
+                .pause(Duration.ofMillis(300))
+                .moveByOffset(-300, -190)
+                .pause(Duration.ofMillis(300))
+                .moveByOffset(-350, -190)
+                .release()
+                .perform();
 
-        // Step 5: Wait until coordinates are close to Kuwait
-        wait.until(driver -> {
-            String coords = latLonField.getText();
-            String[] parts = coords.split(",");
-            double lat = Double.parseDouble(parts[0].trim());
-            double lon = Double.parseDouble(parts[1].trim());
-            return Math.abs(lat - 29.3759) < 0.5 && Math.abs(lon - 47.9774) < 0.5;
-        });
+        click(toggleFullScreenOut);
+        System.out.println("selected Kuwait");
+    }*/
 
-        // Step 6: Print updated values
-        System.out.println("Country: " + countryField.getText());
-        System.out.println("Region: " + regionField.getText());
-        System.out.println("Citi: " + cityField.getText());
-        System.out.println("Coordinat: " + latLonField.getText());
+    public void selectCountryFromMap() throws InterruptedException {
+        // Click full screen
+        click(btnFullScreen);
+        System.out.println("Clicked on Full screen");
+
+        click(cameraControls);
+        System.out.println("Clicked on camera controls");
+
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        System.out.println("clicked on zoom out button six times");
+
+        Actions actions = new Actions(driver);
+        int xOffset = -190;
+        int yOffset = -185;
+        actions.moveToElement(markerElement)
+                .clickAndHold()
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(xOffset, yOffset)
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(xOffset, yOffset)
+                .pause(Duration.ofMillis(500))
+                .moveByOffset(xOffset - 150, yOffset-180) // adjusted last offset
+                .pause(Duration.ofMillis(500))
+                .release()
+                .perform();
+
+        // Exit full screen
+        click(toggleFullScreenOut);
     }
+
 
     public void enterDescription(String description) {
         sendKeys(associationDescriptionField, description);
@@ -319,17 +331,14 @@ public class AssociationCreation extends BasePage {
         js.executeScript("arguments[0].scrollIntoView({block:'center'});", officeBearerPhone1);
         sendKeys(officeBearerPhone1, mobilenumber);
         clickUsingJS(pageContentEditor1);
-
     }
-
 
     public void selectTitleAndUpload(String filePath) {
         js.executeScript("window.scrollBy(0,400);");
-
-        clickUsingJS(titleSelection);
+        click(titleDropdown);
+        click(titleSelection);
         uploadFileInput.sendKeys(filePath);
     }
-
 
     public void selectFacilities() {
         js.executeScript("window.scrollBy(0,400);");
@@ -342,20 +351,23 @@ public class AssociationCreation extends BasePage {
         js.executeScript("window.scrollBy(0,400);");
         click(sunday);
         click(sundayStartTime);
-        sendKeys(sundayStartTime,"05:00");
+        sendKeys(sundayStartTime, "05:00");
         click(sundayEndTime);
-        sendKeys(sundayEndTime,"09:00");
+        sendKeys(sundayEndTime, "09:00");
 
     }
+
     public void selectWorkingDaySaturday() {
         js.executeScript("window.scrollBy(0,400);");
         click(saturday);
         click(saturdayStartTime);
-        sendKeys(saturdayStartTime,"06:00");
+        sendKeys(saturdayStartTime, "06:00");
         click(saturdayEndTime);
-        sendKeys(saturdayEndTime,"09:00");
+        sendKeys(saturdayEndTime, "09:00");
+    }
 
-
+    public void clickRegister() {
+        click(btnRegister);
     }
 }
 

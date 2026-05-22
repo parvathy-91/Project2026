@@ -107,7 +107,7 @@ public class Hook {
             case "chrome":
                 WebDriverManager.chromedriver().setup();
                 ChromeOptions options = new ChromeOptions();
-                options.setPageLoadStrategy(PageLoadStrategy.NONE);
+                options.setPageLoadStrategy(PageLoadStrategy.NORMAL);
                 options.addArguments("--disable-notifications");
 
                 options.addArguments("--disable-gpu");
@@ -137,7 +137,7 @@ public class Hook {
                 throw new IllegalArgumentException("Unsupported browser: " + browser);
         }
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(60));
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 
     }
 

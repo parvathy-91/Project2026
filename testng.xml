@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Regression Suite">
+
+    <test name="Functional Tests">
+        <classes>
+            <class name="Tests.RegistrationPage_Test"/>
+            <class name="Tests.AssociationCreation_Test"/>
+
+        </classes>
+    </test>
+
+</suite>

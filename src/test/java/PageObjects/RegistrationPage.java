@@ -1,6 +1,7 @@
 package PageObjects;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
@@ -93,8 +94,15 @@ public class RegistrationPage extends BasePage {
     @FindBy(xpath="//input[@id=':rg:']")
     private WebElement txtDateOfBirth;
 
-    @FindBy(xpath = "//div[@aria-label='Choose Tuesday, January 8th, 2013']")
+    @FindBy(xpath = "//select[@class='react-datepicker__year-select']")
+    private WebElement yearDropdown;
+
+    @FindBy(xpath = "//select[contains(@class,'react-datepicker__year-select')]/option[@value='1998']")
+    private WebElement selectYear1998;
+
+    @FindBy(xpath = "//div[@aria-label='Choose Monday, May 18th, 1998']")
     private WebElement datePicker;
+
 
     @FindBy(xpath = "//span[normalize-space()='Male']")
     private WebElement chkboxMale;
@@ -160,6 +168,7 @@ public class RegistrationPage extends BasePage {
         click(btnProceed);
 
         String yopmailEmail = yopmailUsername + "@yopmail.com";
+
         enterEmail(yopmailEmail);
         logger.info("Clicking Send OTP button");
         click(btnSendOtp);
@@ -249,7 +258,11 @@ public class RegistrationPage extends BasePage {
         sendKeys(txtfirstName, firstName);
         sendKeys(txtMiddleName, middleName);
         sendKeys(txtLastName, lastName);
+
         click(txtDateOfBirth);
+        click(yearDropdown);
+        click(selectYear1998);
+        yearDropdown.sendKeys(Keys.ESCAPE);
         click(datePicker);
         click(chkboxMale);
         sendKeys(txtPhoneNumber, phoneNumber);

@@ -8,6 +8,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 public class BasePage {
     protected WebDriver driver;
@@ -62,8 +63,12 @@ public class BasePage {
     }
 
     protected void waitForPageLoad() {
-        wait.until(webDriver ->
-                js.executeScript("return document.readyState").equals("complete"));
+        new WebDriverWait(driver, Duration.ofSeconds(30)).until(driver ->
+                Objects.requireNonNull(((JavascriptExecutor) driver)
+                                .executeScript("return document.readyState"))
+                        .toString()
+                        .equals("interactive")
+        );
     }
 
     protected void switchToNewWindow() {

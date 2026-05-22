@@ -3,10 +3,15 @@ package PageObjects;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import java.time.Duration;
 
 
 public class LoginPage extends BasePage {
@@ -16,10 +21,10 @@ public class LoginPage extends BasePage {
         super(driver);
     }
 
-    @FindBy(xpath = "//button[contains(.,'Close')]")
+    @FindBy(xpath = "//div[contains(@class, 'MuiDialogActions')]//button[normalize-space()='Close']")
     private WebElement closebtn;
 
-    @FindBy(xpath = "//button[normalize-space()='Click to Explore']")
+    @FindBy(xpath = "//button[contains(@class,'MuiButtonBase') and normalize-space()='Click to Explore']")
     private WebElement ClickExplore;
 
     @FindBy(xpath = "//input[contains(@class,'MuiInputBase-input') and @type='text']")
@@ -31,16 +36,16 @@ public class LoginPage extends BasePage {
     @FindBy(xpath = "//button[normalize-space()='Sign In']")
     private WebElement signIn;
 
+    @FindBy(xpath="//button[@type='button'and normalize-space()='CLOSE']")
+    private WebElement close;
+
     @FindBy(xpath = "//img[@alt='Profile']")
     private WebElement profileIcon;
 
     @FindBy(xpath = "//span[normalize-space()='Logout']")
     private WebElement btnLogout;
 
-    public void clickCloseButton() throws InterruptedException {
-        Thread.sleep(1000);
-        System.out.println(driver.getPageSource().contains("Close"));
-
+    public void clickCloseButton() {
         click(closebtn);
     }
 
@@ -49,7 +54,7 @@ public class LoginPage extends BasePage {
     }
 
     public void login(String email, String password) {
-        waitForPageLoad();
+
         sendKeys(enterEmail, email);
         sendKeys(enterPassword, password);
         try {
@@ -58,6 +63,7 @@ public class LoginPage extends BasePage {
             logger.error("Interrupted while waiting before Sign In", e);
         }
         click(signIn);
+        click(close);
     }
 
     public boolean isLoginSuccessful() {
@@ -69,11 +75,8 @@ public class LoginPage extends BasePage {
             return false;
         }
     }
-
     public void logout() {
         click(profileIcon);
         click(btnLogout);
     }
-
-
 }
