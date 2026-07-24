@@ -1053,8 +1053,8 @@ Session ID: 45a5df666a715a0cf75178490ea1882c
 	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:291)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
 	at PageObjects.BasePage.click(BasePage.java:26)
-	at PageObjects.LoginPage.clickCloseButton(LoginPage.java:49)
-	at Tests.LoginPage_Test.login_test(LoginPage_Test.java:28)
+	at PageObjects.ProfileCompletionPage.clickCloseButton(LoginPage.java:49)
+	at Tests.ProfileCompletionPage_Test.login_test(LoginPage_Test.java:28)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -2553,3 +2553,782 @@ Session ID: b745f6c0e969c082614386782d4adc4c
 2026-05-21 16:13:47.041 [main] INFO  createNewAssociation - Environment: QA
 2026-05-21 16:14:14.355 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
 2026-05-21 16:14:15.987 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 15:35:19.737 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 15:35:19.746 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 15:35:19.748 [main] INFO  registration_test - Environment: QA
+2026-05-23 15:35:19.773 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 15:35:19.773 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 15:35:19.775 [main] INFO  registration_test - Yopmail Username: parvathy003
+2026-05-23 15:35:19.775 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 15:35:19.876 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 15:35:19.876 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 15:35:19.876 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 15:35:20.271 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-05-23 15:35:20.630 [main] INFO  registration_test - STEP 2: Registering with Yopmail: parvathy003
+2026-05-23 15:35:20.630 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-05-23 15:35:20.930 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-05-23 15:35:21.339 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-05-23 15:35:21.766 [main] INFO  PageObjects.RegistrationPage - Entering email: parvathy003@***
+2026-05-23 15:35:22.153 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-05-23 15:35:32.479 [main] ERROR registration_test - Test failed: 
+org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c137aecf4b9f540aa4653fb51099f9b2, getCurrentWindowHandle {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\KUDSIT\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57078}, goog:processID: 10620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57078/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c137aecf4b9f540aa4653fb51099f9b2
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.getWindowHandle(RemoteWebDriver.java:480)
+	at Utils.YopmailOTPFetcher.getOTPFromYopmail(YopmailOTPFetcher.java:24)
+	at Utils.YopmailOTPFetcher.fetchOTPWithRetry(YopmailOTPFetcher.java:251)
+	at PageObjects.RegistrationPage.registerWithYopmail(RegistrationPage.java:179)
+	at Tests.RegistrationPage_Test.registration_test(RegistrationPage_Test.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-05-23 15:35:32.503 [main] ERROR registration_test - Test FAILED: registration_test
+2026-05-23 15:35:32.960 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 15:36:32.538 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 15:36:32.545 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 15:36:32.545 [main] INFO  registration_test - Environment: QA
+2026-05-23 15:36:32.567 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 15:36:32.567 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 15:36:32.567 [main] INFO  registration_test - Yopmail Username: parvathy004
+2026-05-23 15:36:32.569 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 15:36:32.645 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 15:36:32.645 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 15:36:32.645 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 15:36:33.002 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-05-23 15:36:33.378 [main] INFO  registration_test - STEP 2: Registering with Yopmail: parvathy004
+2026-05-23 15:36:33.378 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-05-23 15:36:33.698 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-05-23 15:36:34.245 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-05-23 15:36:34.524 [main] INFO  PageObjects.RegistrationPage - Entering email: parvathy004@***
+2026-05-23 15:36:34.983 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-05-23 15:37:03.799 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-05-23 15:37:03.801 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-05-23 15:37:04.081 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-05-23 15:37:04.081 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-05-23 15:37:08.389 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-05-23 15:37:14.278 [main] INFO  PageObjects.RegistrationPage - Complete registration process finished
+2026-05-23 15:37:14.318 [main] INFO  registration_test - Credentials stored for login tested:
+2026-05-23 15:37:14.318 [main] INFO  registration_test - Email: parvathy004@yopmail.com
+2026-05-23 15:37:14.318 [main] INFO  registration_test - Password: Test@123
+2026-05-23 15:37:14.318 [main] INFO  registration_test - Registration validation successful
+2026-05-23 15:37:14.326 [main] INFO  registration_test - STEP 6: Logging out registered user
+2026-05-23 15:37:14.327 [main] INFO  PageObjects.RegistrationPage - Logging out registered user
+2026-05-23 15:37:36.506 [main] ERROR registration_test - Test failed: 
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: (//div[contains(@class,'MuiAvatar-root') and normalize-space()='AS'])[2] (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at PageObjects.RegistrationPage.logoutRegisteredUser(RegistrationPage.java:300)
+	at Tests.RegistrationPage_Test.registration_test(RegistrationPage_Test.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//div[contains(@class,'MuiAvatar-root') and normalize-space()='AS'])[2]"}
+  (Session info: chrome=148.0.7778.179)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e57c364712316b3d4bee52b4ac9c8259, findElement {value=(//div[contains(@class,'MuiAvatar-root') and normalize-space()='AS'])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\KUDSIT\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50702}, goog:processID: 19076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50702/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e57c364712316b3d4bee52b4ac9c8259
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:174)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:171)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	... 27 more
+2026-05-23 15:37:36.630 [main] ERROR registration_test - Test FAILED: registration_test
+2026-05-23 15:37:38.915 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 15:48:39.919 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 15:48:39.926 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 15:48:39.926 [main] INFO  registration_test - Environment: QA
+2026-05-23 15:48:39.952 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 15:48:39.953 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 15:48:39.953 [main] INFO  registration_test - Yopmail Username: parvathy005
+2026-05-23 15:48:39.954 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 15:48:40.066 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 15:48:40.067 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 15:48:40.067 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 15:48:40.422 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-05-23 15:48:40.774 [main] INFO  registration_test - STEP 2: Registering with Yopmail: parvathy005
+2026-05-23 15:48:40.775 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-05-23 15:48:41.058 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-05-23 15:48:41.475 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-05-23 15:48:41.840 [main] INFO  PageObjects.RegistrationPage - Entering email: parvathy005@***
+2026-05-23 15:48:42.256 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-05-23 15:49:12.328 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-05-23 15:49:12.331 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-05-23 15:49:12.678 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-05-23 15:49:12.679 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-05-23 15:49:17.229 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-05-23 15:49:22.904 [main] INFO  PageObjects.RegistrationPage - Complete registration process finished
+2026-05-23 15:49:22.912 [main] INFO  registration_test - Credentials stored for login tested:
+2026-05-23 15:49:22.912 [main] INFO  registration_test - Email: parvathy005@yopmail.com
+2026-05-23 15:49:22.912 [main] INFO  registration_test - Password: Test@123
+2026-05-23 15:49:22.913 [main] INFO  registration_test - Registration validation successful
+2026-05-23 15:49:22.913 [main] INFO  registration_test - STEP 6: Logging out registered user
+2026-05-23 15:49:22.914 [main] INFO  PageObjects.RegistrationPage - Logging out registered user
+2026-05-23 15:49:29.731 [main] ERROR registration_test - Test failed: 
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <div class="MuiAvatar-root MuiAvatar-circular MuiAvatar-colorDefault css-1p9u28g">...</div> is not clickable at point (1292, 32). Other element would receive the click: <div class="MuiAvatar-root MuiAvatar-circular MuiAvatar-colorDefault css-1p9u28g">...</div>
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a919ee2da26ba0bec0616c2f4e1ca8a7, clickElement {id=f.451A1E3C4CD27927BFFEB3C803AECD77.d.DE796D0656AD486075D89CA69B5F4D33.e.267}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\KUDSIT\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59490}, goog:processID: 9556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59490/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (a919ee2da26ba0bec0616c2f4e1ca8a7)] -> xpath: //div[contains(@class,'MuiAvatar-root')]]
+Session ID: a919ee2da26ba0bec0616c2f4e1ca8a7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at PageObjects.RegistrationPage.logoutRegisteredUser(RegistrationPage.java:313)
+	at Tests.RegistrationPage_Test.registration_test(RegistrationPage_Test.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-05-23 15:49:29.859 [main] ERROR registration_test - Test FAILED: registration_test
+2026-05-23 15:49:33.834 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 15:55:10.011 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 15:55:10.022 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 15:55:10.023 [main] INFO  registration_test - Environment: QA
+2026-05-23 15:55:10.096 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 15:55:10.161 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 15:55:10.220 [main] INFO  registration_test - Yopmail Username: parvathy006
+2026-05-23 15:55:10.225 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 15:55:10.821 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 15:55:10.821 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 15:55:10.822 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 15:55:13.334 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-05-23 15:55:15.806 [main] INFO  registration_test - STEP 2: Registering with Yopmail: parvathy006
+2026-05-23 15:55:15.810 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-05-23 15:55:17.180 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-05-23 15:55:19.254 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-05-23 15:55:22.839 [main] INFO  PageObjects.RegistrationPage - Entering email: parvathy006@***
+2026-05-23 15:55:25.025 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-05-23 15:56:02.096 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-05-23 15:56:02.099 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-05-23 15:56:03.073 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-05-23 15:56:03.073 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-05-23 15:56:18.903 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-05-23 15:56:39.049 [main] INFO  PageObjects.RegistrationPage - Complete registration process finished
+2026-05-23 15:56:39.101 [main] INFO  registration_test - Credentials stored for login tested:
+2026-05-23 15:56:39.102 [main] INFO  registration_test - Email: parvathy006@yopmail.com
+2026-05-23 15:56:39.102 [main] INFO  registration_test - Password: Test@123
+2026-05-23 15:56:39.102 [main] INFO  registration_test - Registration validation successful
+2026-05-23 15:56:39.103 [main] INFO  registration_test - STEP 6: Logging out registered user
+2026-05-23 15:56:39.103 [main] INFO  PageObjects.RegistrationPage - Logging out registered user
+2026-05-23 15:57:01.000 [main] INFO  registration_test - User logged out successfully
+2026-05-23 15:57:01.003 [main] INFO  registration_test - ========== TEST PASSED ==========
+2026-05-23 15:57:28.546 [main] ERROR registration_test - Test FAILED: registration_test
+2026-05-23 15:57:32.083 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 20:16:47.807 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:16:47.816 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 20:16:47.816 [main] INFO  registration_test - Environment: QA
+2026-05-23 20:16:47.846 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 20:16:47.846 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 20:16:47.846 [main] INFO  registration_test - Yopmail Username: parvathy007
+2026-05-23 20:16:47.846 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 20:16:47.957 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 20:16:47.957 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 20:16:47.957 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 20:16:49.670 [main] ERROR registration_test - Test failed: 
+org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2c459422e9798d4f6a21c4d7f4f4a579, findElement {value=//button[normalize-space()='Close'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\KUDSIT\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52267}, goog:processID: 8176, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52267/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2c459422e9798d4f6a21c4d7f4f4a579
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy33.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:308)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:294)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:291)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at PageObjects.BasePage.click(BasePage.java:26)
+	at PageObjects.RegistrationPage.clickCloseButton(RegistrationPage.java:141)
+	at Tests.RegistrationPage_Test.registration_test(RegistrationPage_Test.java:56)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-05-23 20:16:49.696 [main] ERROR registration_test - Test FAILED: registration_test
+2026-05-23 20:16:50.332 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 20:19:12.889 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:19:12.894 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 20:19:12.894 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 20:19:15.708 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 20:19:16.161 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 20:19:47.954 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:19:47.962 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 20:19:47.962 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 20:20:14.805 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 20:20:15.644 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 20:21:51.916 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:21:51.925 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 20:21:51.925 [main] INFO  registration_test - Environment: QA
+2026-05-23 20:21:51.953 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 20:21:51.953 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 20:21:51.955 [main] INFO  registration_test - Yopmail Username: parvathy008
+2026-05-23 20:21:51.955 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 20:21:52.038 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 20:21:52.040 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 20:21:52.040 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 20:21:52.438 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-05-23 20:21:52.871 [main] INFO  registration_test - STEP 2: Registering with Yopmail: parvathy008
+2026-05-23 20:21:52.871 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-05-23 20:21:53.128 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-05-23 20:21:53.570 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-05-23 20:21:53.847 [main] INFO  PageObjects.RegistrationPage - Entering email: parvathy008@***
+2026-05-23 20:21:54.368 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-05-23 20:22:22.438 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-05-23 20:22:22.442 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-05-23 20:22:22.691 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-05-23 20:22:22.691 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-05-23 20:22:26.858 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-05-23 20:22:32.074 [main] INFO  PageObjects.RegistrationPage - Complete registration process finished
+2026-05-23 20:22:32.081 [main] INFO  registration_test - Credentials stored for login tested:
+2026-05-23 20:22:32.082 [main] INFO  registration_test - Email: parvathy008@yopmail.com
+2026-05-23 20:22:32.082 [main] INFO  registration_test - Password: Test@123
+2026-05-23 20:22:32.082 [main] INFO  registration_test - Registration validation successful
+2026-05-23 20:22:32.083 [main] INFO  registration_test - STEP 6: Logging out registered user
+2026-05-23 20:22:32.083 [main] INFO  PageObjects.RegistrationPage - Logging out registered user
+2026-05-23 20:22:40.756 [main] INFO  registration_test - User logged out successfully
+2026-05-23 20:22:40.756 [main] INFO  registration_test - ========== TEST PASSED ==========
+2026-05-23 20:22:40.765 [main] INFO  registration_test - Test PASSED: registration_test
+2026-05-23 20:22:52.767 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:22:52.767 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 20:22:52.769 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 20:23:01.216 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 20:23:02.068 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 20:25:21.326 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:25:21.334 [main] INFO  registration_test - Browser: CHROME
+2026-05-23 20:25:21.334 [main] INFO  registration_test - Environment: QA
+2026-05-23 20:25:21.361 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-05-23 20:25:21.361 [main] INFO  registration_test - User: Neha Ashok
+2026-05-23 20:25:21.361 [main] INFO  registration_test - Yopmail Username: Neha12
+2026-05-23 20:25:21.361 [main] INFO  registration_test - Phone: 2147483647
+2026-05-23 20:25:21.452 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-05-23 20:25:21.452 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-05-23 20:25:21.452 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-05-23 20:25:21.828 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-05-23 20:25:22.209 [main] INFO  registration_test - STEP 2: Registering with Yopmail: Neha12
+2026-05-23 20:25:22.209 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-05-23 20:25:22.477 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-05-23 20:25:22.910 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-05-23 20:25:23.313 [main] INFO  PageObjects.RegistrationPage - Entering email: Neha12@***
+2026-05-23 20:25:23.723 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-05-23 20:25:52.981 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-05-23 20:25:52.981 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-05-23 20:25:53.249 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-05-23 20:25:53.249 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-05-23 20:25:57.689 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-05-23 20:26:02.692 [main] INFO  PageObjects.RegistrationPage - Complete registration process finished
+2026-05-23 20:26:02.700 [main] INFO  registration_test - Credentials stored for login tested:
+2026-05-23 20:26:02.700 [main] INFO  registration_test - Email: Neha12@yopmail.com
+2026-05-23 20:26:02.700 [main] INFO  registration_test - Password: Test@123
+2026-05-23 20:26:02.700 [main] INFO  registration_test - Registration validation successful
+2026-05-23 20:26:02.700 [main] INFO  registration_test - STEP 6: Logging out registered user
+2026-05-23 20:26:02.700 [main] INFO  PageObjects.RegistrationPage - Logging out registered user
+2026-05-23 20:26:12.240 [main] INFO  registration_test - User logged out successfully
+2026-05-23 20:26:12.241 [main] INFO  registration_test - ========== TEST PASSED ==========
+2026-05-23 20:26:12.247 [main] INFO  registration_test - Test PASSED: registration_test
+2026-05-23 20:26:23.177 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:26:23.177 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 20:26:23.177 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 20:27:06.415 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 20:27:07.215 [main] INFO  registration_test - Test suite execution completed
+2026-05-23 20:58:50.515 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 20:58:50.518 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 20:58:50.518 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 20:59:21.328 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 20:59:21.595 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:02:05.275 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:02:05.281 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:02:05.281 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:02:21.164 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:02:21.521 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:02:44.392 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:02:44.395 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:02:44.395 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:02:59.961 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:03:00.353 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:03:34.804 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:03:34.807 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:03:34.807 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:04:02.348 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:04:02.717 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:07:04.733 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:07:04.736 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:07:04.736 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:07:18.816 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:07:21.275 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:15:36.392 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:15:36.402 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:15:36.403 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:16:10.234 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:16:14.928 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:19:56.253 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:19:56.271 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:19:56.280 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:21:31.736 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:21:34.933 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:24:57.799 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:24:57.803 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:24:57.803 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:25:20.972 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-05-23 21:25:22.740 [main] INFO  createNewAssociation - Test suite execution completed
+2026-05-23 21:27:25.527 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-05-23 21:27:25.531 [main] INFO  createNewAssociation - Browser: CHROME
+2026-05-23 21:27:25.532 [main] INFO  createNewAssociation - Environment: QA
+2026-05-23 21:28:16.317 [main] INFO  createNewAssociation - Test PASSED: createNewAssociation
+2026-05-23 21:28:16.557 [main] INFO  createNewAssociation - Test suite execution completed
+2026-06-02 10:57:15.160 [main] INFO  createNewAssociation - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 10:57:15.172 [main] INFO  createNewAssociation - Browser: CHROME
+2026-06-02 10:57:15.172 [main] INFO  createNewAssociation - Environment: QA
+2026-06-02 10:57:23.809 [main] ERROR createNewAssociation - Test FAILED: createNewAssociation
+2026-06-02 10:57:24.097 [main] INFO  createNewAssociation - Test suite execution completed
+2026-06-02 10:58:21.049 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 10:58:21.054 [main] INFO  registration_test - Browser: CHROME
+2026-06-02 10:58:21.055 [main] INFO  registration_test - Environment: QA
+2026-06-02 10:58:21.082 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-06-02 10:58:21.083 [main] INFO  registration_test - User: Neha Ashok
+2026-06-02 10:58:21.085 [main] INFO  registration_test - Yopmail Username: Neha001
+2026-06-02 10:58:21.085 [main] INFO  registration_test - Phone: 2147483647
+2026-06-02 10:58:21.147 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-06-02 10:58:21.148 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-06-02 10:58:21.148 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-06-02 10:58:21.446 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-06-02 10:58:21.803 [main] INFO  registration_test - STEP 2: Registering with Yopmail: Neha001
+2026-06-02 10:58:21.803 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-06-02 10:58:21.967 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-06-02 10:58:22.224 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-06-02 10:58:22.456 [main] INFO  PageObjects.RegistrationPage - Entering email: Neha001@***
+2026-06-02 10:58:22.756 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-06-02 10:58:48.105 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-06-02 10:58:48.105 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-06-02 10:58:48.288 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-06-02 10:58:48.288 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-06-02 10:58:52.561 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-06-02 10:59:21.337 [main] ERROR registration_test - Test failed: 
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[@aria-label='Choose Monday, May 18th, 1998']' (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at PageObjects.BasePage.click(BasePage.java:26)
+	at PageObjects.RegistrationPage.fillPersonalDetails(RegistrationPage.java:269)
+	at Tests.RegistrationPage_Test.registration_test(RegistrationPage_Test.java:66)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@aria-label='Choose Monday, May 18th, 1998']"}
+  (Session info: chrome=148.0.7778.181)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4d7d75931040be38dee656c72a59d7b0, findElement {value=//div[@aria-label='Choose Monday, May 18th, 1998'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.181, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\kudsit\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52457}, goog:processID: 228, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52457/devtoo..., se:cdpVersion: 148.0.7778.181, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d7d75931040be38dee656c72a59d7b0
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy33.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:308)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:294)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:291)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	... 28 more
+2026-06-02 10:59:21.356 [main] ERROR registration_test - Test FAILED: registration_test
+2026-06-02 10:59:21.666 [main] INFO  registration_test - Test suite execution completed
+2026-06-02 11:22:01.744 [main] INFO  registration_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 11:22:01.750 [main] INFO  registration_test - Browser: CHROME
+2026-06-02 11:22:01.750 [main] INFO  registration_test - Environment: QA
+2026-06-02 11:22:01.769 [main] INFO  registration_test - ========== TEST STARTED ==========
+2026-06-02 11:22:01.770 [main] INFO  registration_test - User: Neha Ashok
+2026-06-02 11:22:01.771 [main] INFO  registration_test - Yopmail Username: Neha001
+2026-06-02 11:22:01.772 [main] INFO  registration_test - Phone: 2147483647
+2026-06-02 11:22:01.858 [main] INFO  PageObjects.RegistrationPage - RegistrationPage initialized
+2026-06-02 11:22:01.859 [main] INFO  registration_test - STEP 1: Closing popup and exploring
+2026-06-02 11:22:01.859 [main] INFO  PageObjects.RegistrationPage - Clicking Close button
+2026-06-02 11:22:02.204 [main] INFO  PageObjects.RegistrationPage - Clicking Explore button
+2026-06-02 11:22:02.558 [main] INFO  registration_test - STEP 2: Registering with Yopmail: Neha001
+2026-06-02 11:22:02.558 [main] INFO  PageObjects.RegistrationPage - Clicking Join Now button
+2026-06-02 11:22:02.756 [main] INFO  PageObjects.RegistrationPage - Clicking Sign Up with Email button
+2026-06-02 11:22:03.102 [main] INFO  PageObjects.RegistrationPage - Clicking Proceed button
+2026-06-02 11:22:03.571 [main] INFO  PageObjects.RegistrationPage - Entering email: Neha001@***
+2026-06-02 11:22:04.066 [main] INFO  PageObjects.RegistrationPage - Clicking Send OTP button
+2026-06-02 11:22:26.408 [main] INFO  PageObjects.RegistrationPage - OTP entered successfully
+2026-06-02 11:22:26.409 [main] INFO  PageObjects.RegistrationPage - Clicking Validate OTP button
+2026-06-02 11:22:26.594 [main] INFO  registration_test - STEP 3: Selecting country and city
+2026-06-02 11:22:26.594 [main] INFO  PageObjects.RegistrationPage - Selecting country and city
+2026-06-02 11:22:31.223 [main] INFO  registration_test - STEP 4: Filling personal details
+2026-06-02 11:22:36.206 [main] INFO  PageObjects.RegistrationPage - Complete registration process finished
+2026-06-02 11:22:36.210 [main] INFO  registration_test - Credentials stored for login tested:
+2026-06-02 11:22:36.210 [main] INFO  registration_test - Email: Neha001@yopmail.com
+2026-06-02 11:22:36.210 [main] INFO  registration_test - Password: Test@123
+2026-06-02 11:22:36.210 [main] INFO  registration_test - Registration validation successful
+2026-06-02 11:22:36.211 [main] INFO  registration_test - STEP 6: Logging out registered user
+2026-06-02 11:22:36.211 [main] INFO  registration_test - User logged out successfully
+2026-06-02 11:22:36.211 [main] INFO  registration_test - ========== TEST PASSED ==========
+2026-06-02 11:22:36.221 [main] INFO  registration_test - Test PASSED: registration_test
+2026-06-02 11:22:36.682 [main] INFO  registration_test - Test suite execution completed
+2026-06-02 11:51:36.476 [main] INFO  login_test - Test suite execution completed
+2026-06-02 11:56:05.736 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 11:56:05.744 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 11:56:05.745 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 11:56:05.763 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 11:56:05.764 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 11:56:05.832 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 11:56:22.098 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 11:56:22.446 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 11:56:24.982 [main] INFO  complete_profile_test - Test PASSED: complete_profile_test
+2026-06-02 11:56:25.411 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 11:57:50.281 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 11:57:50.284 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 11:57:50.284 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 11:57:50.295 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 11:57:50.297 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 11:57:50.341 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 11:57:50.689 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 11:57:51.012 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 11:57:54.898 [main] INFO  complete_profile_test - Test PASSED: complete_profile_test
+2026-06-02 11:57:55.268 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 11:58:29.487 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 11:58:29.493 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 11:58:29.493 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 11:58:29.507 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 11:58:29.508 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 11:58:29.556 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 11:58:29.887 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 11:58:30.246 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 11:58:34.283 [main] INFO  complete_profile_test - Test PASSED: complete_profile_test
+2026-06-02 11:58:34.651 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:15:37.870 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:15:37.876 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:15:37.876 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:15:37.890 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:15:37.891 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:15:37.962 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:15:38.256 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:15:38.563 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:15:41.612 [main] INFO  complete_profile_test - Test PASSED: complete_profile_test
+2026-06-02 14:15:42.004 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:15:59.307 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:15:59.319 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:15:59.319 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:15:59.344 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:15:59.344 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:15:59.414 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:15:59.825 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:16:00.118 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:16:03.216 [main] INFO  complete_profile_test - Test PASSED: complete_profile_test
+2026-06-02 14:16:03.608 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:17:56.147 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:17:56.151 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:17:56.152 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:17:56.167 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:17:56.168 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:17:56.263 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:17:56.604 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:17:56.936 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:17:59.852 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:18:04.826 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:18:05.066 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:24:00.370 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:24:00.375 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:24:00.375 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:24:00.385 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:24:00.386 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:24:00.461 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:24:00.745 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:24:01.071 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:24:04.330 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:24:31.094 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:24:31.380 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:35:40.493 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:35:40.498 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:35:40.498 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:35:40.508 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:35:40.508 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:35:40.575 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:35:40.851 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:35:41.232 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:35:44.604 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:36:11.495 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:36:12.193 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:40:44.147 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:40:44.152 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:40:44.153 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:40:44.178 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:40:44.179 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:40:44.301 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:40:44.690 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:40:45.031 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:40:48.382 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:41:11.610 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:41:11.942 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:45:56.121 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:45:56.125 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:45:56.126 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:45:56.142 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:45:56.142 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:45:56.272 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:45:56.654 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:45:57.071 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:46:00.555 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:46:11.092 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:46:11.422 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:48:25.526 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:48:25.532 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:48:25.532 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:48:25.542 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:48:25.543 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:48:25.630 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:48:26.053 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:48:26.369 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:48:29.939 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:48:45.652 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:48:45.977 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 14:50:30.371 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 14:50:30.377 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 14:50:30.378 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 14:50:30.398 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 14:50:30.399 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 14:50:30.532 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 14:50:31.122 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 14:50:31.570 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 14:50:35.268 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 14:51:02.017 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 14:51:02.517 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-02 15:28:06.698 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-02 15:28:06.710 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-02 15:28:06.711 [main] INFO  complete_profile_test - Environment: QA
+2026-06-02 15:28:06.740 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-02 15:28:06.741 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-02 15:28:06.863 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-02 15:28:07.440 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-02 15:28:08.016 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-02 15:28:11.978 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-02 15:28:38.818 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-02 15:28:39.125 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-04 16:38:47.163 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-04 16:38:47.171 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-04 16:38:47.171 [main] INFO  complete_profile_test - Environment: QA
+2026-06-04 16:38:47.181 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-04 16:38:47.182 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-04 16:38:47.227 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-04 16:38:55.717 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-04 16:38:56.036 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-04 16:39:26.316 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-04 16:39:26.331 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-04 16:39:26.332 [main] INFO  complete_profile_test - Environment: QA
+2026-06-04 16:39:26.357 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-04 16:39:26.358 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-04 16:39:26.426 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-04 16:39:46.606 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-04 16:39:47.431 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-04 16:47:47.667 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-04 16:47:47.673 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-04 16:47:47.674 [main] INFO  complete_profile_test - Environment: QA
+2026-06-04 16:47:47.685 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-04 16:47:47.685 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-04 16:47:47.719 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-04 16:47:54.179 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-04 16:47:54.447 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-04 16:49:02.906 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-04 16:49:02.910 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-04 16:49:02.911 [main] INFO  complete_profile_test - Environment: QA
+2026-06-04 16:49:02.919 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-04 16:49:02.919 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-04 16:49:02.948 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-04 16:49:07.266 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-04 16:49:07.633 [main] INFO  complete_profile_test - Test suite execution completed
+2026-06-09 17:20:15.421 [main] INFO  complete_profile_test - Navigated to URL: https://qa.lokakeralamonline.kerala.gov.in/
+2026-06-09 17:20:15.431 [main] INFO  complete_profile_test - Browser: CHROME
+2026-06-09 17:20:15.432 [main] INFO  complete_profile_test - Environment: QA
+2026-06-09 17:20:15.456 [main] INFO  complete_profile_test - Retrieved Email: Neha001@yopmail.com
+2026-06-09 17:20:15.456 [main] INFO  complete_profile_test - Retrieved Password: Test@123
+2026-06-09 17:20:15.541 [main] INFO  complete_profile_test - STEP 1: Closing popup
+2026-06-09 17:20:16.014 [main] INFO  complete_profile_test - STEP 2: Clicking Explore
+2026-06-09 17:20:16.342 [main] INFO  complete_profile_test - STEP 3: Logging in
+2026-06-09 17:20:19.498 [main] INFO  complete_profile_test - STEP 4: Validating login
+2026-06-09 17:20:26.386 [main] ERROR complete_profile_test - Test FAILED: complete_profile_test
+2026-06-09 17:20:26.662 [main] INFO  complete_profile_test - Test suite execution completed

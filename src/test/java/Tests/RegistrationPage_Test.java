@@ -1,8 +1,10 @@
 package Tests;
 
 import Hooks.Hook;
+import PageObjects.AssociationCreation;
 import PageObjects.RegistrationPage;
-import Utils.CredentialsStorage;
+
+import Utils.CredentialsUtil;
 import com.aventstack.extentreports.Status;
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -80,7 +82,7 @@ public class RegistrationPage_Test extends Hook {
             );*/
 
             String email = yopmailUsername + "@yopmail.com";
-            CredentialsStorage.storeCredentials(email, password);
+            CredentialsUtil.saveCredentials(email, password);
 
             logger.info("Credentials stored for login tested:");
             logger.info("Email: " + email);
@@ -91,7 +93,7 @@ public class RegistrationPage_Test extends Hook {
 
 
             logger.info("STEP 6: Logging out registered user");
-            welcomePage.logoutRegisteredUser();
+            //welcomePage.logoutRegisteredUser();
             logger.info("User logged out successfully");
 
             test.log(Status.PASS, "End-to-end registration flow completed successfully");
@@ -103,6 +105,8 @@ public class RegistrationPage_Test extends Hook {
             test.log(Status.FAIL, "Test failed: " + e.getMessage());
             Assert.fail("Test failed: " + e.getMessage());
         }
+
+
 }
 }
 

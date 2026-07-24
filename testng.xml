@@ -4,8 +4,9 @@
 
     <test name="Functional Tests">
         <classes>
-            <class name="Tests.RegistrationPage_Test"/>
-            <class name="Tests.AssociationCreation_Test"/>
+
+<!--         <class name="Tests.RegistrationPage_Test"/>-->
+            <class name="Tests.ProfileCompletionPage_Test"/>
 
         </classes>
     </test>

@@ -11,6 +11,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 
 import java.time.Duration;
 import java.util.Collections;
+import java.util.List;
 
 public class AssociationCreation extends BasePage {
     private Actions actions;
@@ -139,7 +140,29 @@ public class AssociationCreation extends BasePage {
     private WebElement btnRegister;
 
     public void openMyPages() {
+
+        wait.until(
+                ExpectedConditions.elementToBeClickable(myPages)
+        );
+
         click(myPages);
+    }
+    public void closePopupIfPresent() {
+        By closeBtn = By.xpath("//button[normalize-space()='Change Location Now']");
+
+        try {
+            List<WebElement> elements = driver.findElements(closeBtn);
+
+            if (!elements.isEmpty() && elements.get(0).isDisplayed()) {
+                elements.get(0).click();
+                System.out.println("Popup closed");
+            } else {
+                System.out.println("Popup not shown");
+            }
+
+        } catch (Exception e) {
+            System.out.println("Popup not present, continuing test");
+        }
     }
 
     public void clickRegisterNewAssociation() {
@@ -226,35 +249,36 @@ public class AssociationCreation extends BasePage {
         System.out.println("selected srilanka");
     }*/
 
-    /*public void selectCountryFromMap() throws InterruptedException {
+    public void selectCountryFromMap(){
         click(btnFullScreen);
-        System.out.println("clicked on Full screen ");
         click(cameraControls);
         System.out.println("clicked on camera controls");
-        for (int i = 0; i <6; i++) {
-            click(zoomOut);
-            Thread.sleep(1000); // 1 second wait
-        }
-        System.out.println("clicked on zoom out button five times");
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        click(zoomOut);
+        System.out.println("clicked on zoom out button three times");
 
         Actions actions = new Actions(driver);
+
 
         actions.moveToElement(markerElement)
                 .clickAndHold()
                 .pause(Duration.ofMillis(300))
-                .moveByOffset(-300, -190)
+                .moveByOffset(80, 20)
                 .pause(Duration.ofMillis(300))
-                .moveByOffset(-300, -190)
+                .moveByOffset(80, 20)
                 .pause(Duration.ofMillis(300))
-                .moveByOffset(-350, -190)
+                .moveByOffset(80, 20)
                 .release()
                 .perform();
 
         click(toggleFullScreenOut);
-        System.out.println("selected Kuwait");
-    }*/
+        System.out.println("selected srilanka");
+    }
 
-    public void selectCountryFromMap() throws InterruptedException {
+
+   /* public void selectCountryFromMap() throws InterruptedException {
         // Click full screen
         click(btnFullScreen);
         System.out.println("Clicked on Full screen");
@@ -288,7 +312,7 @@ public class AssociationCreation extends BasePage {
 
         // Exit full screen
         click(toggleFullScreenOut);
-    }
+    }*/
 
 
     public void enterDescription(String description) {

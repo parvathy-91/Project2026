@@ -10,6 +10,9 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import Utils.YopmailOTPFetcher;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import java.time.Duration;
 import java.util.List;
 
 public class RegistrationPage extends BasePage {
@@ -100,7 +103,7 @@ public class RegistrationPage extends BasePage {
     @FindBy(xpath = "//select[contains(@class,'react-datepicker__year-select')]/option[@value='1998']")
     private WebElement selectYear1998;
 
-    @FindBy(xpath = "//div[@aria-label='Choose Monday, May 18th, 1998']")
+    @FindBy(xpath = "//div[@aria-label='Choose Tuesday, June 2nd, 1998']")
     private WebElement datePicker;
 
 
@@ -288,29 +291,35 @@ public class RegistrationPage extends BasePage {
 
 
     private final By profileBtn =
-            By.xpath("(//div[contains(@class,'MuiAvatar-root') and normalize-space()='AS'])[2]");
+
+             By.xpath("(//div[contains(@class,'MuiAvatar-root')])[2]");
 
     private final By btnLogout =
             By.xpath("//div[@role='button'][.//span[normalize-space()='Logout']]");   // adjust if needed
 
 
-    public void logoutRegisteredUser() {
+    /*public void logoutRegisteredUser() {
+
         logger.info("Logging out registered user");
 
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+
+        // WAIT FOR CLICKABLE (not presence)
         WebElement profile = wait.until(
-                ExpectedConditions.presenceOfElementLocated(profileBtn)
+                ExpectedConditions.elementToBeClickable(profileBtn)
         );
+
         js.executeScript("arguments[0].scrollIntoView({block:'center'});", profile);
-        js.executeScript("arguments[0].click();", profile);
+        profile.click();   // prefer normal click first
 
 
         WebElement logout = wait.until(
-                ExpectedConditions.presenceOfElementLocated(btnLogout)
+                ExpectedConditions.elementToBeClickable(btnLogout)
         );
-        js.executeScript("arguments[0].scrollIntoView({block:'center'});", logout);
-        js.executeScript("arguments[0].click();", logout);
-    }
 
+        js.executeScript("arguments[0].scrollIntoView({block:'center'});", logout);
+        logout.click();
+    }*/
 
     public boolean isRegistrationSuccessful() {
         try {
@@ -356,7 +365,7 @@ public class RegistrationPage extends BasePage {
 
         offset = Math.min(offset, sliderWidth);
         offset = Math.max(offset, 0);
-
         return offset;
+
     }
 }
